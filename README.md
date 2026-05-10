@@ -1,0 +1,2 @@
+# T.ai
+Yapay zeka 
